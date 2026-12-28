@@ -4,7 +4,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;background:#0a191b;color:#effaf6;font:16px system-ui;padding:24px}main{width:min(640px,100%);border-top:2px solid #72f4bc;padding:32px 0}header,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;font:14px monospace}b,a{color:#72f4bc}h1{font-size:clamp(38px,8vw,76px);line-height:1;letter-spacing:-.055em;margin:64px 0 20px}p{color:#b2ccca;line-height:1.6}footer{border-top:1px solid #355052;padding-top:22px;margin-top:64px}
 </style>
-<main><header>ARVIRIZQI / DOKPLOY <b>v1.0.0</b></header><h1>Halaman uji<br>berhasil dimuat.</h1><p id="status">Memeriksa layanan...</p><footer>main <a href="/health">/health</a></footer></main>
+<main><header>ARVIRIZQI / DOKPLOY <b>v1.0.1</b></header><h1>Halaman uji<br>berhasil dimuat.</h1><p id="status">Memeriksa layanan...</p><footer>main <a href="/health">/health</a></footer></main>
 <script>
 fetch('/health',{cache:'no-store'}).then(async r=>{if(!r.ok||(await r.text()).trim()!=='ok')throw Error();document.querySelector('#status').textContent='Layanan aktif. Endpoint /health merespons dengan benar.'}).catch(()=>document.querySelector('#status').textContent='Endpoint /health belum merespons dengan benar.')
 </script></html>
